@@ -1,0 +1,9 @@
+com\jakartamissionudbl\missionjakarta\beans\NavigationBean.class
+com\jakartamissionudbl\missionjakarta\resources\JakartaEE10Resource.class
+com\jakartamissionudbl\missionjakarta\entities\Lieu.class
+com\jakartamissionudbl\missionjakarta\beans\UtilisateurBean.class
+com\jakartamissionudbl\missionjakarta\JakartaRestConfiguration.class
+com\jakartamissionudbl\missionjakarta\business\UtilisateurEntrepriseBean.class
+com\jakartamissionudbl\missionjakarta\beans\LieuBean.class
+com\jakartamissionudbl\missionjakarta\entities\Utilisateur.class
+com\jakartamissionudbl\missionjakarta\business\LieuEntrepriseBean.class

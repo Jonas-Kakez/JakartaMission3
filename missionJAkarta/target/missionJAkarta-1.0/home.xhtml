@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Page d'accueil</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" 
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+
+    <style>
+        body {
+            background: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .card-custom {
+            max-width: 450px;
+            border-radius: 15px;
+        }
+
+        .btn-custom {
+            font-size: 1.1rem;
+            padding: 10px;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-custom:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Couleurs vives personnalisées */
+        .btn-vert {
+            background-color: #28a745;
+            color: white;
+            border: none;
+        }
+
+        .btn-vert:hover {
+            background-color: #218838;
+        }
+
+        .btn-bleu {
+            background-color: #00bfff; /* bleu ciel */
+            color: white;
+            border: none;
+        }
+
+        .btn-bleu:hover {
+            background-color: #009acd; /* bleu plus foncé au hover */
+        }
+    </style>
+</h:head>
+
+<h:body class="d-flex justify-content-center align-items-center vh-100">
+
+    <div class="card shadow p-4 bg-white card-custom text-center">
+
+        <!-- Image du drapeau -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg"
+             class="img-fluid mb-3 border border-secondary"
+             style="width: 150px; border-radius: 8px;"
+             alt="Indonésie"/>
+
+        <h3 class="mb-4">Bienvenue dans votre espace</h3>
+
+        <h:form>
+
+            <h:commandButton value="Ajouter un lieu"
+                             action="#{navigationController.voirLieu}"
+                             styleClass="btn btn-vert btn-custom w-100 mb-3"/>
+
+            <h:commandButton value="À propos"
+                             action="#{navigationController.voirApropos}"
+                             styleClass="btn btn-bleu btn-custom w-100"/>
+
+        </h:form>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</h:body>
+</html>
